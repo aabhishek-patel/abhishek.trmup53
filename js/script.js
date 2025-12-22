@@ -100,11 +100,10 @@ for (let i = 0; i<more.length; i++){
     svgPath.y = 20;
     svgPath.smoothing = 0;
 
-    button.addEventListener('click', e => {
+    <!-- button.addEventListener('click', e => {
+  e.preventDefault();
 
-      e.preventDefault();
-
-      if (!button.classList.contains('loading')) {
+  if (!button.classList.contains('loading')) {
 
         button.classList.add('loading');
 
@@ -121,18 +120,19 @@ for (let i = 0; i<more.length; i++){
         });
 
         setTimeout(() => {
-          svg.innerHTML = getPath(0, 0, [
-            [3, 14],
-            [8, 19],
-            [21, 6]
-          ]);
-        }, duration / 2);
+  const link = document.createElement('a');
+  link.href = button.getAttribute('href');
+  link.download = 'Abhishek_Patel_CV.pdf';
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}, 500);
 
       }
 
     });
 
-  });
+  }); 
 
   function getPoint(point, i, a, smoothing) {
     let cp = (current, previous, next, reverse) => {
