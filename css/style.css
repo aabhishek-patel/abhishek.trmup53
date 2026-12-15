@@ -310,12 +310,15 @@ span {
 
 /* ---------- Intro Video  --------- */
 .home-img {
+    position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
-    max-width: 420px; /* Keeps the vertical reel compact on desktop */
+    max-width: 380px;
     width: 100%;
     margin: 0 auto;
+    border-radius: 24px;
+    overflow: hidden;
 }
 
 .home-img video {
@@ -324,16 +327,14 @@ span {
     aspect-ratio: 9 / 16;
     object-fit: cover;
     display: block;
+
     /* Zoom in slightly and push bottom-right corner outside the frame */
     transform: scale(1.12) translate(-3%, -3%);
     transform-origin: center center;
 
-    /* Feathers all 4 edges so the video box dissolves into the dark background */
+    /* Blend edges into your dark background */
     -webkit-mask-image: radial-gradient(ellipse 68% 72% at 50% 50%, #000 58%, transparent 100%);
-    mask-image: radial-gradient(ellipse 68% 72% at 50% 50%, #000 0%, transparent 100%);
-
-    /* Slight contrast/brightness tune to match dark slate background */
-    filter: brightness(0.92) contrast(1.06);
+    mask-image: radial-gradient(ellipse 68% 72% at 50% 50%, #000 58%, transparent 100%);
 }
   /* ---------------------- Download Button --------------------- */
 
