@@ -51,7 +51,7 @@ ScrollReveal().reveal('.home-content p, .skills-column', { origin: 'right' });
  
 
 /*======================= typed js ====================*/
-var x = window.location.href;
+/*var x = window.location.href;
 if(!x.includes('service')) {
     const typed = new Typed('.multiple-text', {
         strings: ['Automation Tester', 'Web Designer', 'Traveller'],
@@ -61,6 +61,34 @@ if(!x.includes('service')) {
         loop: true
     });
 }
+*/
+
+/*======================= Typed JS ====================*/
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const typedElement = document.querySelector(".multiple-text");
+
+    if (typedElement && typeof Typed !== "undefined") {
+
+        new Typed(".multiple-text", {
+            strings: [
+                "Automation Tester",
+                "Web Designer",
+                "Traveller"
+            ],
+            typeSpeed: 100,
+            backSpeed: 100,
+            backDelay: 1000,
+            loop: true
+        });
+
+    } else {
+        console.error("Typed.js library or target element not found!");
+    }
+
+});
+
 
 
 
@@ -100,7 +128,7 @@ for (let i = 0; i<more.length; i++){
     svgPath.y = 20;
     svgPath.smoothing = 0;
 
-    <!-- button.addEventListener('click', e => {
+    button.addEventListener('click', e => {
   e.preventDefault();
 
   if (!button.classList.contains('loading')) {
