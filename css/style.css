@@ -308,7 +308,25 @@ span {
     color:var(--text-color);
   }
 
+/* ---------- Intro Video  --------- */
+.home-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 420px; /* Keeps the vertical reel compact on desktop */
+    width: 100%;
+    margin: 0 auto;
+}
 
+.home-img video {
+    width: 100%;
+    max-height: 75vh; /* Prevents tall vertical videos from overflowing the hero */
+    aspect-ratio: 9 / 16;
+    object-fit: contain; /* Shows the full 9:16 frame instead of cropping top/bottom */
+    object-position: center top;
+    border-radius: 16px;
+    /*mix-blend-mode: screen;  Hides dark tones; use multiply on light backgrounds to hide white */
+}
   /* ---------------------- Download Button --------------------- */
 
 
