@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume — Abhishek Patel</title>
+  <meta name="description" content="Resume of Abhishek Patel — Software Tester with 5+ years of experience in enterprise application testing, manual QA and Playwright-focused test automation.">
+  <meta name="theme-color" content="#10070C">
+  <link rel="canonical" href="https://www.linkedin.com/in/aabhishek-patel/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Geist:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/token.css">
+  <link rel="stylesheet" href="css/base.css">
+  <style>
+    @layer sections {
+      body { padding-block: var(--space-xl) var(--space-3xl); }
+      body::after { display: none; }
+      .bar {
+        display: flex; flex-wrap: wrap; gap: var(--space-s); justify-content: space-between; align-items: center;
+        margin-bottom: var(--space-xl);
+      }
+      .bar__actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+      .sheet {
+        padding: clamp(1.25rem, 4vw, 3.5rem);
+        border: 1px solid var(--line);
+        border-radius: var(--radius-l);
+        background: linear-gradient(180deg, var(--ink-900), var(--ink-950));
+        box-shadow: var(--shadow-2);
+      }
+      .r-head { display: grid; gap: 0.6rem; padding-bottom: var(--space-l); border-bottom: 1px solid var(--line-strong); }
+      .r-head h1 { font-family: var(--font-display); font-size: var(--step-4); font-weight: 300; letter-spacing: -0.035em; }
+      .r-head h1 em { color: var(--rose-300); }
+      .r-head .role { color: var(--text-muted); }
+      .r-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; list-style: none; padding: 0; font-size: var(--step--1); }
+      .r-links a { color: var(--rose-200); }
+      .r-sec { display: grid; grid-template-columns: 11rem 1fr; gap: var(--space-l); padding-block: var(--space-l); border-bottom: 1px solid var(--line); }
+      .r-sec:last-child { border-bottom: 0; }
+      .r-sec > h2 { font-family: var(--font-mono); font-size: var(--step--2); letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); padding-top: 0.3rem; }
+      .r-item + .r-item { margin-top: var(--space-m); }
+      .r-item__top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.2rem 1rem; }
+      .r-item h3 { font-size: var(--step-0); font-weight: 600; line-height: 1.4; }
+      .r-item .meta { font-family: var(--font-mono); font-size: var(--step--2); color: var(--text-muted); white-space: nowrap; }
+      .r-item .sub { color: var(--rose-200); font-size: var(--step--1); }
+      .r-item ul, .r-list { padding-left: 0.8rem; margin-top: 0.4rem; display: grid; gap: 0.3rem; color: var(--text-muted); font-size: var(--step--1); }
+      .r-item li::marker, .r-list li::marker { color: var(--wine-600); }
+      .r-skills { display: grid; gap: 0.35rem; font-size: var(--step--1); color: var(--text-muted); }
+      .r-skills b { color: var(--ivory); font-weight: 500; }
+      .r-note { margin-top: var(--space-l); font-size: var(--step--2); color: var(--faint); font-family: var(--font-mono); }
+      @media (max-width: 680px) { .r-sec { grid-template-columns: 1fr; gap: 0.6rem; } }
+
+      @media print {
+        @page { margin: 14mm 14mm; }
+        :root {
+          --text-muted: #333;
+          --rose-200: #6E1738;
+          --accent: #64132F;
+          --ivory: #111;
+          --line: #d8d8d8;
+          --line-strong: #b8b8b8;
+          --faint: #555;
+        }
+        body { background: #fff !important; color: #111; padding: 0; font-size: 10.5pt; }
+        .bar, .r-note { display: none; }
+        .sheet { border: 0; padding: 0; box-shadow: none; background: #fff !important; }
+        .r-sec { break-inside: avoid; padding-block: 0.6rem; }
+        .r-sec > h2 {
+          color: #64132F !important;
+          font-weight: 700;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        .r-head h1 { font-size: 24pt; }
+        .r-head h1 em { color: #64132F !important; }
+        a { color: inherit !important; }
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container" style="max-width: 920px">
+    <div class="bar">
+      <a class="btn btn--ghost btn--small" href="index.html">← Back to portfolio</a>
+      <div class="bar__actions">
+        <button class="btn btn--primary btn--small" type="button" onclick="window.print()">Save as PDF / Print</button>
+      </div>
+    </div>
+
+    <article class="sheet">
+      <header class="r-head">
+        <h1>Abhishek <em>Patel</em></h1>
+        <p class="role">Software Tester · Manual &amp; Automation Testing · Playwright</p>
+        <ul class="r-links">
+          <li><a class="link-u" href="mailto:imsabhishekpatel@gmail.com">imsabhishekpatel@gmail.com</a></li>
+          <li><a class="link-u" href="tel:+919312721013">+91 9312721013</a></li>
+          <li><a class="link-u" href="tel:+919911191013">+91 9911191013</a></li>
+          <li><a class="link-u" href="https://www.linkedin.com/in/aabhishek-patel/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li>Noida, Uttar Pradesh, India</li>
+        </ul>
+      </header>
+
+      <section class="r-sec">
+        <h2>Summary</h2>
+        <div>
+          <p class="r-list">Software Tester with 5+ years of experience in quality assurance for enterprise web applications. Experienced in test planning, test scenario and test case design, execution, defect reporting, and release validation. Skilled in functional, regression, smoke, sanity, system, end-to-end, cross-browser, compatibility, accessibility, API and database testing. Worked on ESG, virtual AGM and board meeting platforms, including critical live-meeting workflows such as live broadcasting, Q&amp;A and voting. Familiar with Playwright using JavaScript/TypeScript and Selenium WebDriver using Java, with a career focus on growing into a Playwright-focused Automation Test Engineer role.</p>
+        </div>
+      </section>
+
+      <section class="r-sec">
+        <h2>Skills</h2>
+        <div class="r-skills">
+          <p><b>Testing:</b> Manual Testing, Functional Testing, Regression Testing, Smoke Testing, Sanity Testing, System Testing, End-to-End Testing, Compatibility Testing, Cross-Browser Testing, Accessibility Testing, Performance Testing, Translation Testing, Load Testing, Parallel Testing, Release Validation, Production Verification</p>
+          <p><b>Automation:</b> Playwright (JavaScript/TypeScript), Selenium WebDriver (Java)</p>
+          <p><b>API Testing:</b> Postman, REST Assured</p>
+          <p><b>Databases:</b> MySQL, SQL Server, SQL</p>
+          <p><b>Defect Tracking &amp; Version Control:</b> Redmine, Jira, Git, GitLab, GitHub</p>
+          <p><b>Programming:</b> Java and JavaScript (currently developing practical proficiency); SQL (working knowledge)</p>
+          <p><b>QA Practices:</b> Test Planning, Test Scenario Design, Test Case Writing, Test Execution, Defect Lifecycle, Root Cause Analysis, Sprint Planning, Agile/Scrum</p>
+          <p><b>Platforms:</b> Windows, macOS, Android, iOS</p>
+        </div>
+      </section>
+
+      <section class="r-sec">
+        <h2>Experience</h2>
+        <div class="r-item">
+          <div class="r-item__top"><h3>Convene India Pvt. Ltd. (Azeus Group) — Software Tester</h3><span class="meta">Sep 2021 – Present</span></div>
+          <p class="sub">Noida, Uttar Pradesh</p>
+          <ul>
+            <li>Prepare and execute test plans, test scenarios and test cases for enterprise web applications and product features, including ESG Admin functionality.</li>
+            <li>Perform functional, regression, smoke, sanity, system, end-to-end, compatibility and cross-browser testing across product releases.</li>
+            <li>Test APIs using Postman and REST Assured, and perform database validation using SQL, MySQL and SQL Server where required.</li>
+            <li>Report, reproduce and track software defects using Redmine and Jira; collaborate with development teams to investigate and resolve issues.</li>
+            <li>Conduct release validation and production verification to help ensure application readiness and stability.</li>
+            <li>Contribute to automation testing using Playwright (JavaScript/TypeScript) and Selenium WebDriver (Java).</li>
+            <li>Participate in sprint planning, root cause analysis and quality activities throughout the software testing lifecycle.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="r-sec">
+        <h2>Projects</h2>
+        <div>
+          <div class="r-item">
+            <div class="r-item__top"><h3>ESG Platform</h3><span class="meta">Current project</span></div>
+            <p class="sub">Enterprise Web Application · Admin Feature Testing</p>
+            <ul>
+              <li>Test Admin features and related business workflows in a web-based ESG platform.</li>
+              <li>Create and execute test scenarios and cases, and perform functional, regression, system, smoke and end-to-end testing.</li>
+              <li>Carry out API, database, cross-browser, compatibility and accessibility testing based on feature requirements.</li>
+              <li>Support defect investigation, release validation and production verification.</li>
+            </ul>
+          </div>
+          <div class="r-item">
+            <div class="r-item__top"><h3>Virtual AGM</h3><span class="meta">Convene Product</span></div>
+            <p class="sub">Web-Based Annual General Meeting Platform</p>
+            <ul>
+              <li>Tested key virtual meeting capabilities, including live broadcasting, live Q&amp;A and live voting.</li>
+              <li>Performed regression, smoke, sanity, compatibility, translation, critical-functionality, load and parallel testing.</li>
+              <li>Conducted pre-meeting health checks to verify platform readiness before live meetings.</li>
+              <li>Validated live meeting functionality across devices, browsers and browser versions, including Windows, macOS, Android and iOS.</li>
+            </ul>
+          </div>
+          <div class="r-item">
+            <div class="r-item__top"><h3>Convene Board Portal</h3><span class="meta">Convene Product</span></div>
+            <p class="sub">Board &amp; Executive Meeting Management Software</p>
+            <ul>
+              <li>Created and executed test plans and test cases for board meeting workflows and product features.</li>
+              <li>Performed regression, smoke, sanity, compatibility, translation and critical-functionality testing.</li>
+              <li>Tested application behavior across Windows, Android, iOS and macOS devices.</li>
+              <li>Logged defects in Redmine and collaborated with development teams on investigation and resolution.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="r-sec">
+        <h2>Education</h2>
+        <div>
+          <div class="r-item">
+            <div class="r-item__top"><h3>Galgotias University, Greater Noida</h3><span class="meta">2019 – 2021</span></div>
+            <p class="sub">Master of Computer Applications (MCA) · CGPA: 8.05/10</p>
+          </div>
+          <div class="r-item">
+            <div class="r-item__top"><h3>Institute of Management Studies, Noida</h3><span class="meta">2016 – 2019</span></div>
+            <p class="sub">Bachelor of Computer Applications (BCA) · 69.53%</p>
+          </div>
+          <div class="r-item">
+            <div class="r-item__top"><h3>Gorakhpur Public School, Gorakhpur</h3><span class="meta">2014 – 2015</span></div>
+            <p class="sub">Intermediate (Class XII) · 63.6%</p>
+          </div>
+          <div class="r-item">
+            <div class="r-item__top"><h3>Central Academy Senior Secondary School, Gorakhpur</h3><span class="meta">2013</span></div>
+            <p class="sub">High School (Class X) · CGPA: 7.4/10</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="r-sec">
+        <h2>Certifications &amp; Training</h2>
+        <ul class="r-list">
+          <li><strong>Playwright:</strong> Playwright Automation Testing – Udemy online course training.</li>
+          <li><strong>Selenium:</strong> Automation Testing with Selenium WebDriver and Java – Training.</li>
+          <li><strong>HP (Hewlett-Packard):</strong> Java and PHP Programming – Certification.</li>
+          <li><strong>CETPA Infotech Pvt. Ltd.:</strong> Android Application Development – Certification.</li>
+        </ul>
+      </section>
+
+      <section class="r-sec">
+        <h2>Achievements</h2>
+        <ul class="r-list">
+          <li><strong>Application Development Award:</strong> Recognized by SOIT (School of Information Technology) for application development.</li>
+          <li><strong>Co-Team Leader:</strong> Led and coordinated a student project team as Co-Team Leader.</li>
+        </ul>
+      </section>
+    </article>
+    <p class="r-note">Use “Save as PDF / Print” to export this resume. Update the LinkedIn URL if your public profile address changes.</p>
+  </main>
+</body>
+</html>
