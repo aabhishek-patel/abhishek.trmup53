@@ -19,7 +19,11 @@
 </head>
     
 <body>
-    
+        <!-- Icon sprite -->
+  	<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+		<symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></symbol>
+    </svg>
+	
     <!-- header design -->
     <header class="header">
         <a href="#home" class="logo"><img src="images/logo/mix_logo.png" class="logo"></a>
@@ -80,20 +84,13 @@
                     </li>
                   </ul>
             </div>
-            <!-- <a href="/download.php" class="btn">Download my CV</a> -->
-
-            <div class="container">
-                <a href="Abhishek_Patel.pdf" download="Abhishek_Patel_CV" class="cv">
-                    <ul>
-                        <li>&#68;ownload my CV</li>
-                        <li>&#68;ownloading</li>
-                        <li>&#68;ownloaded</li>
-                    </ul>
-                    <div>
-                        <svg viewBox="0 0 24 24"></svg>
-                    </div>
-                </a>
-            </div>
+            <!-- View Resume button will opern Resume.html -->
+            <a class="btn btn--primary" href="resume.html" data-magnetic>
+                View Resume
+                <svg class="btn__icon" aria-hidden="true">
+                    <use href="#i-ext"/>
+                </svg>
+            </a>
         </div>
 
         <div class="home-img">
