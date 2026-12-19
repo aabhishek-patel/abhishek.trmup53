@@ -119,3 +119,31 @@ div.login-form form div.extra{
     flex-direction: row;
     justify-content: space-between;
 }
+
+ /*---- Download Buton -----*/
+
+.bar__actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.download-btn {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--accent, #0ef);
+    color: #1f242d;
+    font-size: 19px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    flex-shrink: 0;
+}
+
+.download-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 10px var(--accent, #0ef);
+}
