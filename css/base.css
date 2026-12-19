@@ -111,7 +111,7 @@
   .btn--primary:hover {
     background:       
        linear-gradient(var(--wine-700), var(--wine-700)) padding-box,
-      conic-gradient(from var(--angle), var(--wine-600), var(--rose-300), var(--wine-700) 40%, var(--wine-600) 70%, var(--rose-300)) border-box;;
+      conic-gradient(from var(--angle), var(--wine-600), var(--rose-300), var(--wine-700) 40%, var(--wine-600) 70%, var(--rose-300)) border-box;
     border-color: #66f5ff;
 }
   .btn--primary::before {
