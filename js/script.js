@@ -72,11 +72,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (typedElement && typeof Typed !== "undefined") {
 
         new Typed(".multiple-text", {
-            strings: [
-                "Automation Tester",
-                "Web Designer",
-                "Traveller"
-            ],
+            strings: ["Software Tester","Automation Tester","Traveller","QA Engineer"],
             typeSpeed: 100,
             backSpeed: 100,
             backDelay: 1000,
