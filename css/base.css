@@ -103,15 +103,15 @@
   /* Primary: wine core with a rotating conic rim */
   .btn--primary {
     color: #1f242d;
-    background:
-      linear-gradient(var(--wine-700), var(--wine-700)) padding-box,
-      conic-gradient(from var(--angle), var(--wine-600), var(--rose-300), var(--wine-700) 40%, var(--wine-600) 70%, var(--rose-300)) border-box;
-    border: 1px solid #0ef;
+    background: #0ef;
+    border: 1px solid rgba(36, 177, 187, 0.35);
     box-shadow: 0 10px 30px -12px rgba(0, 238, 255, 0.45);
     animation: spin-angle 6s linear infinite;
   }
   .btn--primary:hover {
-    background: #66f5ff;
+    background:       
+       linear-gradient(var(--wine-700), var(--wine-700)) padding-box,
+      conic-gradient(from var(--angle), var(--wine-600), var(--rose-300), var(--wine-700) 40%, var(--wine-600) 70%, var(--rose-300)) border-box;;
     border-color: #66f5ff;
 }
   .btn--primary::before {
